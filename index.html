@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshClean Laundry — Bersih, Wangi, Siap Pakai</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body id="home">
+
+  <!-- NAVBAR -->
+  <nav id="navbar-utama" class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home">
+        <span class="brand-icon"><i class="bi bi-droplet-fill"></i></span>
+        FreshClean
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNavigasi">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#layanan">Layanan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#harga">Daftar Harga</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cara-kerja">Cara Kerja</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary rounded-pill px-4 fw-semibold" href="#pesan">Pesan Sekarang</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span id="status-badge" class="badge-status mb-3 d-inline-flex align-items-center gap-2">
+            <span class="status-dot"></span>
+            <span id="teks-status">Memeriksa jam operasional...</span>
+          </span>
+          <h1 class="display-4 fw-800 mb-3 lh-sm">
+            Cucian Beres Tanpa Ribet, <span class="text-primary">Gratis Antar-Jemput.</span>
+          </h1>
+          <p class="lead text-secondary mb-4">
+            Layanan laundry higienis dengan sistem 1 mesin untuk 1 pelanggan, setrika uap boiler, dan pilihan parfum premium.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#pesan" class="btn btn-primary btn-lg rounded-pill px-4 fw-semibold shadow-sm">
+              <i class="bi bi-bag-check me-2"></i>Pesan Laundry
+            </a>
+            <a href="#harga" class="btn btn-outline-secondary btn-lg rounded-pill px-4 fw-semibold">
+              Lihat Harga
+            </a>
+          </div>
+          <div class="d-flex gap-4 mt-4 pt-2 text-secondary small">
+            <div><i class="bi bi-check-circle-fill text-primary me-1"></i> Selesai Tepat Waktu</div>
+            <div><i class="bi bi-check-circle-fill text-primary me-1"></i> Tidak Dicampur</div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="hero-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=900&q=80" alt="Layanan Laundry Modern" class="img-fluid rounded-4 shadow-lg">
+            <div class="floating-card shadow">
+              <div class="d-flex align-items-center gap-3">
+                <div class="icon-box-sm bg-primary-subtle text-primary">
+                  <i class="bi bi-lightning-charge-fill"></i>
+                </div>
+                <div>
+                  <div class="fw-bold small">Paket Express 6 Jam</div>
+                  <div class="text-muted" style="font-size: 0.78rem;">Siap pakai di hari yang sama</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- LAYANAN UNGGULAN -->
+    <section id="layanan" class="py-section">
+      <div class="container">
+        <div class="text-center max-w-600 mx-auto mb-5">
+          <span class="section-tag">LAYANAN KAMI</span>
+          <h2 class="fw-bold mt-2">Perawatan Terbaik untuk Setiap Jenis Kain</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="service-card h-100">
+              <div class="icon-box bg-primary-subtle text-primary mb-3">
+                <i class="bi bi-basket2-fill"></i>
+              </div>
+              <h5 class="fw-bold">Cuci Komplit</h5>
+              <p class="text-secondary small mb-0">Cuci, kering, setrika uap, dan lipat rapi. Cocok untuk pakaian harian Anda.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="service-card h-100">
+              <div class="icon-box bg-warning-subtle text-warning mb-3">
+                <i class="bi bi-clock-history"></i>
+              </div>
+              <h5 class="fw-bold">Laundry Express</h5>
+              <p class="text-secondary small mb-0">Butuh cepat? Cucian selesai dalam 6 jam dengan hasil tetap bersih dan wangi.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="service-card h-100">
+              <div class="icon-box bg-info-subtle text-info mb-3">
+                <i class="bi bi-stars"></i>
+              </div>
+              <h5 class="fw-bold">Cuci Satuan</h5>
+              <p class="text-secondary small mb-0">Perawatan khusus untuk jas, kebaya, gaun, bedcover, dan selimut tebal.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="service-card h-100">
+              <div class="icon-box bg-success-subtle text-success mb-3">
+                <i class="bi bi-truck"></i>
+              </div>
+              <h5 class="fw-bold">Antar-Jemput</h5>
+              <p class="text-secondary small mb-0">Kurir kami jemput dan antar langsung ke depan pintu rumah Anda.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DAFTAR HARGA -->
+    <section id="harga" class="py-section bg-soft">
+      <div class="container">
+        <div class="text-center max-w-600 mx-auto mb-5">
+          <span class="section-tag">TRANSPARAN & TERJANGKAU</span>
+          <h2 class="fw-bold mt-2">Daftar Harga Layanan</h2>
+        </div>
+
+        <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="table-responsive">
+            <table class="table table-hov er align-middle mb-0 custom-table">
+              <thead>
+                <tr>
+                  <th>Jenis Layanan</th>
+                  <th>Estimasi Selesai</th>
+                  <th>Keterangan</th>
+                  <th class="text-end">Harga</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="fw-semibold">Cuci Kering Lipat</td>
+                  <td><span class="badge bg-light text-dark border">2 Hari</span></td>
+                  <td class="text-secondary small">Tanpa setrika, lipat rapi</td>
+                  <td class="text-end fw-bold text-primary">Rp 6.000 / kg</td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold">Cuci Komplit + Setrika Uap</td>
+                  <td><span class="badge bg-light text-dark border">2 Hari</span></td>
+                  <td class="text-secondary small">Paling populer, wangi tahan lama</td>
+                  <td class="text-end fw-bold text-primary">Rp 8.000 / kg</td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold">Laundry Express (Kilat)</td>
+                  <td><span class="badge bg-warning-subtle text-warning-emphasis">6 Jam</span></td>
+                  <td class="text-secondary small">Prioritas pengerjaan cepat</td>
+                  <td class="text-end fw-bold text-primary">Rp 15.000 / kg</td>
+                </tr>
+                <tr>
+                  <td class="fw-semibold">Cuci Bedcover / Selimut</td>
+                  <td><span class="badge bg-light text-dark border">3 Hari</span></td>
+                  <td class="text-secondary small">Anti tungau & pengeringan maksimal</td>
+                  <td class="text-end fw-bold text-primary">Rp 25.000 / pcs</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARA KERJA -->
+    <section id="cara-kerja" class="py-section">
+      <div class="container">
+        <div class="text-center max-w-600 mx-auto mb-5">
+          <span class="section-tag">ALUR PEMESANAN</span>
+          <h2 class="fw-bold mt-2">4 Langkah Mudah Laundry</h2>
+        </div>
+
+        <div class="row g-4 text-center">
+          <div class="col-md-3">
+            <div class="step-number">1</div>
+            <h6 class="fw-bold mt-3">Pesan Online</h6>
+            <p class="text-secondary small">Isi form pemesanan dan pilih paket sesuai kebutuhan.</p>
+          </div>
+          <div class="col-md-3">
+            <div class="step-number">2</div>
+            <h6 class="fw-bold mt-3">Kurir Menjemput</h6>
+            <p class="text-secondary small">Tim kami datang menjemput cucian sesuai jadwal Anda.</p>
+          </div>
+          <div class="col-md-3">
+            <div class="step-number">3</div>
+            <h6 class="fw-bold mt-3">Proses Cuci & Setrika</h6>
+            <p class="text-secondary small">Pakaian diproses higienis dengan parfum pilihan.</p>
+          </div>
+          <div class="col-md-3">
+            <div class="step-number">4</div>
+            <h6 class="fw-bold mt-3">Diantar Kembali</h6>
+            <p class="text-secondary small">Cucian tiba rapi, wangi, dan siap masuk lemari.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM PEMESANAN & ESTIMASI REAL-TIME -->
+    <section id="pesan" class="py-section bg-soft">
+      <div class="container">
+        <div class="text-center max-w-600 mx-auto mb-5">
+          <span class="section-tag">PESAN SEKARANG</span>
+          <h2 class="fw-bold mt-2">Jadwalkan Penjemputan Cucian</h2>
+        </div>
+
+        <div class="row g-4 align-items-start">
+          <!-- Kolom Form -->
+          <div class="col-lg-7">
+            <div class="card border-0 shadow-sm rounded-4 p-4">
+              <form id="formLaundry" onsubmit="return prosesPesanan(event)" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="nama" class="form-label fw-semibold small">Nama Lengkap</label>
+                    <input type="text" class="form-control" id="nama" placeholder="Contoh: Budi Santoso" required>
+                    <div class="invalid-feedback">Nama lengkap belum diisi.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="telepon" class="form-label fw-semibold small">Nomor WhatsApp</label>
+                    <input type="tel" class="form-control" id="telepon" inputmode="numeric" placeholder="08xxxxxxxxxx" required>
+                    <div class="invalid-feedback">Nomor WhatsApp belum diisi.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="paket" class="form-label fw-semibold small">Pilih Paket</label>
+                    <select class="form-select" id="paket" onchange="onPaketChange()">
+                      <option value="6000" data-satuan="kg">Cuci Kering Lipat (Rp 6.000/kg)</option>
+                      <option value="8000" data-satuan="kg" selected>Cuci Komplit + Setrika (Rp 8.000/kg)</option>
+                      <option value="15000" data-satuan="kg">Laundry Express 6 Jam (Rp 15.000/kg)</option>
+                      <option value="25000" data-satuan="pcs">Cuci Bedcover / Selimut (Rp 25.000/pcs)</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="tanggal" class="form-label fw-semibold small">Tanggal Penjemputan</label>
+                    <input type="date" class="form-control" id="tanggal" required>
+                    <div class="invalid-feedback">Tanggal penjemputan belum dipilih.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="berat" class="form-label fw-semibold small d-flex justify-content-between">
+                      <span id="label-jumlah">Perkiraan Berat Cucian</span>
+                      <span class="text-primary fw-bold"><span id="nilai-berat">3</span> <span id="satuan-jumlah">kg</span></span>
+                    </label>
+                    <input type="range" class="form-range" id="berat" min="1" max="20" value="3" oninput="updateEstimasi()">
+                  </div>
+
+                  <!-- Pilihan Parfum (Chip Radio) -->
+                  <div class="col-12">
+                    <label class="form-label fw-semibold small d-block mb-2">Pilihan Parfum</label>
+                    <div class="d-flex flex-wrap gap-2">
+                      <input type="radio" class="btn-check" name="parfum" id="pOcean" value="Ocean Fresh" checked onchange="updateEstimasi()">
+                      <label class="btn btn-sm rounded-pill px-3 parfum-chip" for="pOcean">Ocean Fresh</label>
+
+                      <input type="radio" class="btn-check" name="parfum" id="pLavender" value="Lavender" onchange="updateEstimasi()">
+                      <label class="btn btn-sm rounded-pill px-3 parfum-chip" for="pLavender">Lavender</label>
+
+                      <input type="radio" class="btn-check" name="parfum" id="pSakura" value="Sakura" onchange="updateEstimasi()">
+                      <label class="btn btn-sm rounded-pill px-3 parfum-chip" for="pSakura">Sakura</label>
+
+                      <input type="radio" class="btn-check" name="parfum" id="pMorning" value="Morning Breeze" onchange="updateEstimasi()">
+                      <label class="btn btn-sm rounded-pill px-3 parfum-chip" for="pMorning">Morning Breeze</label>
+
+                      <input type="radio" class="btn-check" name="parfum" id="pFreesia" value="Freesia & Pear" onchange="updateEstimasi()">
+                      <label class="btn btn-sm rounded-pill px-3 parfum-chip" for="pFreesia">Freesia &amp; Pear</label>
+
+                      <input type="radio" class="btn-check" name="parfum" id="pCotton" value="Vanilla Cotton" onchange="updateEstimasi()">
+                      <label class="btn btn-sm rounded-pill px-3 parfum-chip" for="pCotton">Vanilla Cotton</label>
+                    </div>
+                  </div>
+
+                  <!-- Layanan Tambahan -->
+                  <div class="col-12">
+                    <label class="form-label fw-semibold small d-block">Tambahan</label>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="antiNoda" value="5000" onchange="updateEstimasi()">
+                      <label class="form-check-label small" for="antiNoda">Pembersih Noda (+Rp 5.000)</label>
+                    </div>
+                  </div>
+
+                  <!-- Metode Pembayaran -->
+                  <div class="col-12">
+                    <label class="form-label fw-semibold small d-block mb-2">Metode Pembayaran</label>
+                    <div class="row g-2">
+                      <div class="col-4">
+                        <input type="radio" class="btn-check" name="pembayaran" id="payTunai" value="Tunai" checked onchange="updatePembayaran()">
+                        <label class="payment-option" for="payTunai">
+                          <i class="bi bi-cash-coin fs-5"></i>
+                          <span class="fw-semibold small">Tunai</span>
+                        </label>
+                      </div>
+                      <div class="col-4">
+                        <input type="radio" class="btn-check" name="pembayaran" id="payQris" value="QRIS" onchange="updatePembayaran()">
+                        <label class="payment-option" for="payQris">
+                          <i class="bi bi-qr-code-scan fs-5"></i>
+                          <span class="fw-semibold small">QRIS</span>
+                        </label>
+                      </div>
+                      <div class="col-4">
+                        <input type="radio" class="btn-check" name="pembayaran" id="payTransfer" value="Transfer Bank" onchange="updatePembayaran()">
+                        <label class="payment-option" for="payTransfer">
+                          <i class="bi bi-bank fs-5"></i>
+                          <span class="fw-semibold small">Transfer</span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <!-- Detail Info Pembayaran Dinamis -->
+                    <div id="info-pembayaran" class="payment-info mt-2"></div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="alamat" class="form-label fw-semibold small">Alamat Penjemputan</label>
+                    <textarea class="form-control" id="alamat" rows="3" placeholder="Tuliskan alamat lengkap & patokan rumah..." required></textarea>
+                    <div class="invalid-feedback">Alamat penjemputan belum diisi.</div>
+                  </div>
+
+                  <div class="col-12 pt-2 d-flex gap-2">
+                    <button type="submit" class="btn btn-primary rounded-pill px-4 fw-semibold">
+                      <i class="bi bi-send me-2"></i>Konfirmasi Pesanan
+                    </button>
+                    <button type="reset" class="btn btn-light border rounded-pill px-4" onclick="resetPesanan()">Reset</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Kolom Ringkasan Estimasi Real-Time -->
+          <div class="col-lg-5">
+            <div class="summary-card rounded-4 p-4 shadow-sm">
+              <h5 class="fw-bold mb-3"><i class="bi bi-receipt me-2 text-primary"></i>Ringkasan Estimasi</h5>
+              <div class="d-flex justify-content-between mb-2 small">
+                <span class="text-secondary">Paket</span>
+                <span id="ringkasan-paket" class="fw-semibold text-end">Cuci Komplit + Setrika</span>
+              </div>
+              <div class="d-flex justify-content-between mb-2 small">
+                <span id="ringkasan-label-jumlah" class="text-secondary">Berat</span>
+                <span id="ringkasan-berat" class="fw-semibold">3 kg</span>
+              </div>
+              <div class="d-flex justify-content-between mb-2 small">
+                <span class="text-secondary">Parfum</span>
+                <span id="ringkasan-parfum" class="fw-semibold">Ocean Fresh</span>
+              </div>
+              <div class="d-flex justify-content-between mb-2 small">
+                <span class="text-secondary">Layanan Tambahan</span>
+                <span id="ringkasan-tambahan" class="fw-semibold">Tidak ada</span>
+              </div>
+              <div class="d-flex justify-content-between mb-2 small">
+                <span class="text-secondary">Pembayaran</span>
+                <span id="ringkasan-pembayaran" class="fw-semibold">Tunai</span>
+              </div>
+              <hr>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold">Estimasi Total</span>
+                <span id="estimasi-harga" class="fs-4 fw-800 text-primary">Rp 24.000</span>
+              </div>
+              <p class="text-muted mt-2 mb-0" style="font-size: 0.78rem;">
+                *Untuk layanan kiloan, berat final akan ditimbang ulang oleh kurir saat penjemputan.
+              </p>
+
+              <!-- Notifikasi Berhasil -->
+              <div id="hasil-pesanan" class="alert alert-success mt-3 mb-0 small d-none" role="alert"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="small">&copy; 2026 <strong>FreshClean Laundry</strong>. Buka setiap hari 07.00 – 21.00 WIB.</div>
+      <div class="d-flex gap-3 small">
+        <a href="#layanan" class="footer-link">Layanan</a>
+        <a href="#harga" class="footer-link">Harga</a>
+        <a href="#pesan" class="footer-link">Pesan</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tombol Back to Top -->
+  <button id="btn-top" class="btn btn-primary rounded-circle shadow" onclick="keAtas()" title="Kembali ke atas">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap JS & External JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
